@@ -58,6 +58,7 @@ src/utils/server/recipeIndex.generated.ts
 
 # local planning docs
 /docs
+!docs/cooklang-spec
 
 # ocado trolley session + spike output
 /.ocado
