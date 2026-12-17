@@ -19,23 +19,23 @@
 		"ocado": "tsx src/shopping/cli/trolley.ts"
 	},
 	"dependencies": {
-		"next": "16.4.6",
+		"next": "16.5.3",
 		"react": "19.3.1",
 		"react-dom": "19.3.1"
 	},
 	"devDependencies": {
-		"@cooklang/cooklang": "0.19.1",
-		"@types/node": "26.6.6",
-		"@types/react": "19.3.0",
+		"@cooklang/cooklang": "0.24.0",
+		"@types/node": "26.6.12",
+		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
-		"concurrently": "10.0.7",
+		"concurrently": "10.1.0",
 		"gray-matter": "4.0.3",
-		"oxfmt": "0.79.0",
-		"oxlint": "1.94.0",
-		"playwright": "1.65.1",
-		"sharp": "0.35.5",
-		"tsx": "4.23.15",
+		"oxfmt": "0.83.0",
+		"oxlint": "1.98.0",
+		"playwright": "1.66.0",
+		"sharp": "0.35.6",
+		"tsx": "4.23.16",
 		"typescript": "7.0.2",
-		"vitest": "5.1.1"
+		"vitest": "5.1.2"
 	}
 }
